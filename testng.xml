@@ -1,0 +1,13 @@
+<suite name="Screenshot Suite"> 
+
+  <test name="Screenshot Tests"> 
+
+    <classes> 
+
+      <class name="scrennshotDemoTest.ScreenshotDemoTest"/> 
+
+    </classes> 
+
+  </test> 
+
+</suite> 
